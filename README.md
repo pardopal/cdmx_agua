@@ -1,20 +1,26 @@
-# Pron¢stico semanal de solicitudes de pipas en la CDMX
+# Pronóstico semanal de solicitudes de pipas en la CDMX
 
-En caso de que hubiera problemas al momento de hacer la ejecuci¢n y no le mostrar  los resultados, sub¡ todos los archivos generados.
-Tambien quer¡a explicarle porque hay 4 documentos bajo el nombre Entregable1\_Especificaci¢n. En realidad, me confund¡ en esa instrucci¢n y cuando
-ya estaba terminando me di cuenta que podr¡a haberse referido a la entrega de la propuesta. Aun as¡ agregue los cuatro documentos porque fue
-el proceso para establecer las metricas, parametros, splits, arquitectura, configuraciones a comparar, hiperpar metros fijos, etc.
-Los documentos en entregables corresponden a lo siguiente:
+## Nota sobre los archivos
 
-* Entregable1A\_Especificaci¢n: Es la propuesta que entregamos y nos di¢ retroalimentaci¢n.
-* Entregable1B\_Especificaci¢n: Borrador que escrib¡ despues de recibir la retroalimentaci¢n.
-* Entregable1C\_Especificaci¢n: Escrito de 1 hoja con las modificaciones y lo que creo debi¢ ser mi primera entrega.
-Aun as¡ cuando en el chat con Claude di la intrucci¢n con las especificaciones de ese documento, gener¢ dudas en Claude.
-Por lo que en otro chat ped¡ que evaluara el Entregable1C y dijera lo que hacia falta, es por eso que hice el:
-* Entregable1D\_Especificaci¢n: Es m s especifico con lo que se busca del proyecto.
+En caso de que haya problemas al ejecutar el código y no se muestren los resultados, subí todos los archivos generados.
 
+## Documentos de especificación
 
+También quería explicarle por qué hay cuatro documentos con el nombre `Entregable1_Especificación`. Me confundí con esa instrucción y, cuando ya estaba terminando, me di cuenta de que podría haberse referido a la entrega de la propuesta. Aun así, agregué los cuatro documentos porque reflejan el proceso para establecer las métricas, los parámetros, los *splits*, la arquitectura, las configuraciones a comparar y los hiperparámetros fijos, entre otros.
 
-Aprovecho este espacio para mencionar que para la interpretaci¢n que ped¡a en los entregables me apoye de libetas que hice para los examenes de la
-materia, en los que se juntaba la informaci¢n de las presentaciones y explicaciones de los c¢digos. Ambas libretas se encuentran en entregables/Anexos\_Referencias
+Los documentos de la carpeta `entregables` corresponden a lo siguiente:
+
+| Archivo | Descripción |
+|---|---|
+| `Entregable1A_Especificación` | Propuesta que entregamos y sobre la que recibimos retroalimentación. |
+| `Entregable1B_Especificación` | Borrador que escribí después de recibir la retroalimentación. |
+| `Entregable1C_Especificación` | Documento de una hoja con las modificaciones; es lo que creo que debió ser mi primera entrega. |
+| `Entregable1D_Especificación` | Versión más específica sobre lo que se busca en el proyecto. |
+
+Cuando le di a Claude la instrucción con las especificaciones del `Entregable1C`, le generó dudas. Por eso, en otro chat le pedí que evaluara ese documento y señalara lo que hacía falta; a partir de esa revisión escribí el `Entregable1D`.
+
+## Material de apoyo para la interpretación
+
+Para la interpretación que se pedía en los entregables me apoyé en las libretas que hice para los exámenes de la materia, que reúnen la información de las presentaciones y la explicación de los códigos. Ambas libretas se encuentran en `entregables/Anexos_Referencias`.
+
 
