@@ -1,0 +1,15 @@
+numero,tabla,etiqueta,descripcion
+1,base_mun_final,folio_alc,Folio de alcaldía
+2,base_mun_final,alcaldia,Nombre de la alcaldia
+3,base_mun_final,pob,Población total
+4,base_mun_final,pob_nbi,Población pobre por Necesidades Básicas Insatisfechas (NBI)
+5,base_mun_final,idsm,Valor del Indice de Desarrollo Social
+6,base_mun_final,ids_ccevj,IDS de Vivienda
+7,base_mun_final,ids_csj,IDS de Adec. sanitaria
+8,base_mun_final,ids_caej,IDS de Adec. energética
+9,base_mun_final,ids_ctelj,IDS de Telecomunicaciones
+10,base_mun_final,ids_cbdj,IDS de Bienes durables
+11,base_mun_final,ids_rei,IDS de Educación
+12,base_mun_final,ids_cassi,IDS de Seguridad social
+13,base_mun_final,ids_casi,IDS de Salud
+15,base_mun_final,e_idsm,Estrato de IDS

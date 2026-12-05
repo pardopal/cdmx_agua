@@ -1,0 +1,25 @@
+subcarpeta,archivo,esquema_columnas,filas_leidas,duplicados_folio,fecha_no_parseada,alcaldia_no_mapeada,otros_temas,filas_utiles
+faltas,FALTAS CAPTADAS AÑO 2023.csv,folio|medio_de_recepción|ubicación|campamento_o_alcaldía|alcaldía|status|fecha_ingreso|fecha_georreferenciación|latitud|longitud|codificación_y_tipo_de_codificación|dictamen|Unnamed: 12,63515,0,0,0,0,63515
+faltas,FALTAS CAPTADAS AÑO 2024.csv,folio|medio_de_recepción|ubicación|campamento_o_alcaldía|alcaldía|status|fecha_ingreso|fecha_georreferenciación|latitud|longitud|codificación_y_tipo_de_codificación|dictamen|Unnamed: 12|Unnamed: 13,78475,0,1,1,0,78474
+faltas,FALTAS CAPTADAS AÑO 2025.csv,folio|medio_de_recepción|ubicación|campamento_o_alcaldía|alcaldía|status|fecha_ingreso|fecha_georreferenciación|latitud|longitud|codificación_y_tipo_de_codificación|dictamen|Unnamed: 12,91362,0,0,0,0,91362
+faltas,FALTAS DE AGUA 2018.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,46755,0,0,0,0,46755
+faltas,FALTAS DE AGUA 2019.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,49634,0,0,0,0,49634
+faltas,FALTAS DE AGUA 2020.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,21265,0,0,0,0,21265
+faltas,FALTAS DE AGUA 2021.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,31544,0,0,0,0,31544
+faltas,FALTAS DE AGUA 2022.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,33794,0,0,0,0,33794
+fugas,FUGAS 2018.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,34979,0,0,0,0,34979
+fugas,FUGAS 2019.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,29227,0,0,0,0,29227
+fugas,FUGAS 2020.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,18896,0,0,0,0,18896
+fugas,FUGAS 2021.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,20608,0,0,0,0,20608
+fugas,FUGAS 2022.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,39451,0,0,0,0,39451
+fugas,FUGAS 2023.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,36241,0,0,0,0,36241
+fugas,FUGAS 2024.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,44044,0,0,0,0,44044
+fugas,FUGAS 2025.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,56141,0,0,0,0,56141
+pipas,SOLICITUD DE PIPAS 2018.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,21364,0,0,0,0,21364
+pipas,SOLICITUD DE PIPAS 2019.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,19805,0,0,0,0,19805
+pipas,SOLICITUD DE PIPAS 2020.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,12125,0,0,0,0,12125
+pipas,SOLICITUD DE PIPAS 2021.csv,folio|medio_de_recepción|ubicación|atiende|alcaldia|status|fecha_captura|fecha_georeferenciacion|Column1|tipo_solucion,27535,0,0,0,0,27535
+pipas,SOLICITUD DE PIPAS 2022.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,41822,0,0,0,0,41822
+pipas,SOLICITUD DE PIPAS 2023.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,36731,0,0,0,0,36731
+pipas,SOLICITUD DE PIPAS 2024.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,41861,0,0,0,0,41861
+pipas,SOLICITUD DE PIPAS 2025.csv,folio|medio_recepcion|ubicacion|atiende|alcaldia|estatus|fecha_reporte|fecha_georreferenciacion|latitude|longitude|concat|dictamen,44967,0,0,0,0,44967

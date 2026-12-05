@@ -1,0 +1,9 @@
+diagnostico,valor,p_valor
+Razón de dispersión de Pearson (Poisson),28.275890294534033,
+Cameron–Trivedi: α (coef. auxiliar),0.50167857907164,3.078901534858249e-05
+α estimado NB2,0.5715257329470016,3.785143799273623e-276
+LR Poisson vs NB2,46693.98846556942,0.0
+Log-verosimilitud Poisson,-35549.297447631776,
+Log-verosimilitud NB2,-12202.303214847067,
+AIC Poisson,71126.59489526355,
+AIC NB2,24434.606429694133,

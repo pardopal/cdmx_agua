@@ -1,0 +1,4 @@
+tercil,devianza (media ± DE) | GRU,devianza (media ± DE) | Poisson GLM,devianza (media ± DE) | Binomial Negativa (NB2),devianza (media ± DE) | Naive persistencia (y τ−1),devianza (media ± DE) | Naive estacional (y τ−52),MAE (media ± DE) | GRU,MAE (media ± DE) | Poisson GLM,MAE (media ± DE) | Binomial Negativa (NB2),MAE (media ± DE) | Naive persistencia (y τ−1),MAE (media ± DE) | Naive estacional (y τ−52)
+T1 Alta vulnerabilidad,24.686 ± 0.601,30.121 ± 0.000,27.932 ± 0.000,16.390 ± 0.000,58.543 ± 0.000,18.79 ± 0.59,21.66 ± 0.00,23.33 ± 0.00,15.95 ± 0.00,32.35 ± 0.00
+T2 Media vulnerabilidad,34.749 ± 3.113,33.534 ± 0.000,31.827 ± 0.000,29.336 ± 0.000,174.754 ± 0.000,31.29 ± 1.21,31.17 ± 0.00,34.11 ± 0.00,32.84 ± 0.00,80.46 ± 0.00
+T3 Baja vulnerabilidad,25.631 ± 0.836,20.346 ± 0.000,20.888 ± 0.000,19.804 ± 0.000,73.475 ± 0.000,20.60 ± 0.29,18.93 ± 0.00,18.82 ± 0.00,20.09 ± 0.00,42.39 ± 0.00

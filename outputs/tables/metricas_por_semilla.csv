@@ -1,0 +1,541 @@
+modelo,seed,conjunto,nivel,grupo,n,devianza_poisson,mae
+Poisson GLM,,train,global,Global,3328.0,17.276563316444648,17.01765010451434
+Poisson GLM,,train,alcaldia,Azcapotzalco,208.0,24.872409474759834,20.12562732301084
+Poisson GLM,,train,alcaldia,Benito Juárez,208.0,21.277714773723567,28.15662390891479
+Poisson GLM,,train,alcaldia,Coyoacán,208.0,36.96593466908869,36.34689640335257
+Poisson GLM,,train,alcaldia,Cuajimalpa de Morelos,208.0,4.851348528966645,2.4057777827613083
+Poisson GLM,,train,alcaldia,Cuauhtémoc,208.0,11.745378904639791,18.767740278753198
+Poisson GLM,,train,alcaldia,Gustavo A. Madero,208.0,35.31005667545951,44.26855315801667
+Poisson GLM,,train,alcaldia,Iztacalco,208.0,28.07572591475961,23.898904537917183
+Poisson GLM,,train,alcaldia,Iztapalapa,208.0,31.14568507843027,34.379914850237256
+Poisson GLM,,train,alcaldia,La Magdalena Contreras,208.0,3.7809957767737115,2.045350501851333
+Poisson GLM,,train,alcaldia,Miguel Hidalgo,208.0,3.324990964045365,3.2931018433995782
+Poisson GLM,,train,alcaldia,Milpa Alta,208.0,1.9134199439453545,0.9716361148086816
+Poisson GLM,,train,alcaldia,Tlalpan,208.0,15.904876331522985,20.44052092475842
+Poisson GLM,,train,alcaldia,Tláhuac,208.0,34.01510228551396,14.579652253023092
+Poisson GLM,,train,alcaldia,Venustiano Carranza,208.0,10.618006185072716,10.409154281029316
+Poisson GLM,,train,alcaldia,Xochimilco,208.0,5.048421349932647,4.489709646991944
+Poisson GLM,,train,alcaldia,Álvaro Obregón,208.0,7.5749462064796935,7.703237863403232
+Poisson GLM,,train,tercil,T1 Alta vulnerabilidad,1248.0,15.301416794353154,12.817797381945121
+Poisson GLM,,train,tercil,T2 Media vulnerabilidad,1040.0,17.286016702147634,17.73712552462554
+Poisson GLM,,train,tercil,T3 Baja vulnerabilidad,1040.0,19.637285757251448,21.337997951486194
+Binomial Negativa (NB2),,train,global,Global,3328.0,18.220604497376538,18.334056654180223
+Binomial Negativa (NB2),,train,alcaldia,Azcapotzalco,208.0,25.52025262942939,21.18404123859469
+Binomial Negativa (NB2),,train,alcaldia,Benito Juárez,208.0,21.202777342697633,27.824707093841877
+Binomial Negativa (NB2),,train,alcaldia,Coyoacán,208.0,38.607458407461024,36.61858493265363
+Binomial Negativa (NB2),,train,alcaldia,Cuajimalpa de Morelos,208.0,4.157934240021885,2.4116167885793933
+Binomial Negativa (NB2),,train,alcaldia,Cuauhtémoc,208.0,12.344862342314531,19.419379066857942
+Binomial Negativa (NB2),,train,alcaldia,Gustavo A. Madero,208.0,42.043880208514196,50.128114891046195
+Binomial Negativa (NB2),,train,alcaldia,Iztacalco,208.0,25.949556656313753,23.59781406515712
+Binomial Negativa (NB2),,train,alcaldia,Iztapalapa,208.0,46.33366906013548,46.82168890886914
+Binomial Negativa (NB2),,train,alcaldia,La Magdalena Contreras,208.0,3.2591802290530802,2.0834162575103905
+Binomial Negativa (NB2),,train,alcaldia,Miguel Hidalgo,208.0,3.222208420739915,3.2482073593265546
+Binomial Negativa (NB2),,train,alcaldia,Milpa Alta,208.0,1.673272911709088,0.9990563273561677
+Binomial Negativa (NB2),,train,alcaldia,Tlalpan,208.0,13.156770450235335,19.015142826341965
+Binomial Negativa (NB2),,train,alcaldia,Tláhuac,208.0,30.423483756452697,15.312600681353196
+Binomial Negativa (NB2),,train,alcaldia,Venustiano Carranza,208.0,10.746446831344798,11.116083504449461
+Binomial Negativa (NB2),,train,alcaldia,Xochimilco,208.0,3.522138917254999,3.950666529817063
+Binomial Negativa (NB2),,train,alcaldia,Álvaro Obregón,208.0,9.365779554346831,9.613785995128795
+Binomial Negativa (NB2),,train,tercil,T1 Alta vulnerabilidad,1248.0,16.394752554140116,14.697095255207987
+Binomial Negativa (NB2),,train,tercil,T2 Media vulnerabilidad,1040.0,18.452719498108294,19.373483048872192
+Binomial Negativa (NB2),,train,tercil,T3 Baja vulnerabilidad,1040.0,20.179511828528497,21.658983938254938
+Naive persistencia (y τ−1),,train,global,Global,3328.0,17.009704241345403,16.585486778846153
+Naive persistencia (y τ−1),,train,alcaldia,Azcapotzalco,208.0,32.10370502706941,22.634615384615383
+Naive persistencia (y τ−1),,train,alcaldia,Benito Juárez,208.0,23.301613030398855,28.192307692307693
+Naive persistencia (y τ−1),,train,alcaldia,Coyoacán,208.0,43.41989377456683,42.61057692307692
+Naive persistencia (y τ−1),,train,alcaldia,Cuajimalpa de Morelos,208.0,4.577357064852619,2.8485576923076925
+Naive persistencia (y τ−1),,train,alcaldia,Cuauhtémoc,208.0,12.543214497787694,18.4375
+Naive persistencia (y τ−1),,train,alcaldia,Gustavo A. Madero,208.0,33.85539985339348,38.01923076923077
+Naive persistencia (y τ−1),,train,alcaldia,Iztacalco,208.0,25.239860181494514,26.61298076923077
+Naive persistencia (y τ−1),,train,alcaldia,Iztapalapa,208.0,15.809872981244183,15.802884615384615
+Naive persistencia (y τ−1),,train,alcaldia,La Magdalena Contreras,208.0,3.848591470134223,2.5673076923076925
+Naive persistencia (y τ−1),,train,alcaldia,Miguel Hidalgo,208.0,3.515306643612535,2.860576923076923
+Naive persistencia (y τ−1),,train,alcaldia,Milpa Alta,208.0,1.8129470288322231,1.0721153846153846
+Naive persistencia (y τ−1),,train,alcaldia,Tlalpan,208.0,14.133352463411102,21.129807692307693
+Naive persistencia (y τ−1),,train,alcaldia,Tláhuac,208.0,30.383768506820097,19.03846153846154
+Naive persistencia (y τ−1),,train,alcaldia,Venustiano Carranza,208.0,13.29131584861769,11.161057692307692
+Naive persistencia (y τ−1),,train,alcaldia,Xochimilco,208.0,4.682064488757054,4.646634615384615
+Naive persistencia (y τ−1),,train,alcaldia,Álvaro Obregón,208.0,9.637005000533948,7.733173076923077
+Naive persistencia (y τ−1),,train,tercil,T1 Alta vulnerabilidad,1248.0,11.778432823199813,10.709535256410257
+Naive persistencia (y τ−1),,train,tercil,T2 Media vulnerabilidad,1040.0,17.32018758977845,17.275
+Naive persistencia (y τ−1),,train,tercil,T3 Baja vulnerabilidad,1040.0,22.976746594687064,22.947115384615383
+Naive estacional (y τ−52),,train,global,Global,3328.0,55.40976166442714,26.039212740384617
+Naive estacional (y τ−52),,train,alcaldia,Azcapotzalco,208.0,100.4025738664821,36.54326923076923
+Naive estacional (y τ−52),,train,alcaldia,Benito Juárez,208.0,85.2078426038484,47.88461538461539
+Naive estacional (y τ−52),,train,alcaldia,Coyoacán,208.0,149.50291410234252,64.97596153846153
+Naive estacional (y τ−52),,train,alcaldia,Cuajimalpa de Morelos,208.0,9.691559876936775,3.1225961538461537
+Naive estacional (y τ−52),,train,alcaldia,Cuauhtémoc,208.0,49.18392472397732,37.39423076923077
+Naive estacional (y τ−52),,train,alcaldia,Gustavo A. Madero,208.0,153.87812438343545,57.84615384615385
+Naive estacional (y τ−52),,train,alcaldia,Iztacalco,208.0,93.17031342770376,37.38701923076923
+Naive estacional (y τ−52),,train,alcaldia,Iztapalapa,208.0,48.875883205289924,28.221153846153847
+Naive estacional (y τ−52),,train,alcaldia,La Magdalena Contreras,208.0,5.864614340053336,2.8173076923076925
+Naive estacional (y τ−52),,train,alcaldia,Miguel Hidalgo,208.0,10.898659089405017,6.117788461538462
+Naive estacional (y τ−52),,train,alcaldia,Milpa Alta,208.0,3.1143923683788413,1.4855769230769231
+Naive estacional (y τ−52),,train,alcaldia,Tlalpan,208.0,40.06692995007127,36.23557692307692
+Naive estacional (y τ−52),,train,alcaldia,Tláhuac,208.0,73.11255455811201,22.04326923076923
+Naive estacional (y τ−52),,train,alcaldia,Venustiano Carranza,208.0,31.69185657170101,16.19471153846154
+Naive estacional (y τ−52),,train,alcaldia,Xochimilco,208.0,15.161714521412675,8.786057692307692
+Naive estacional (y τ−52),,train,alcaldia,Álvaro Obregón,208.0,16.732329041683755,9.572115384615385
+Naive estacional (y τ−52),,train,tercil,T1 Alta vulnerabilidad,1248.0,31.032681490553006,16.59815705128205
+Naive estacional (y τ−52),,train,tercil,T2 Media vulnerabilidad,1040.0,61.03283666029215,24.82451923076923
+Naive estacional (y τ−52),,train,tercil,T3 Baja vulnerabilidad,1040.0,79.03918287721108,38.583173076923075
+Poisson GLM,,val,global,Global,832.0,28.13257062926732,23.7806382010337
+Poisson GLM,,val,alcaldia,Azcapotzalco,52.0,36.841631339143426,25.214431984700035
+Poisson GLM,,val,alcaldia,Benito Juárez,52.0,25.823840323822516,26.55713811061459
+Poisson GLM,,val,alcaldia,Coyoacán,52.0,16.575079609147316,16.925841492832912
+Poisson GLM,,val,alcaldia,Cuajimalpa de Morelos,52.0,5.447333479273021,2.7949908423303977
+Poisson GLM,,val,alcaldia,Cuauhtémoc,52.0,18.875905003984517,22.39142635953235
+Poisson GLM,,val,alcaldia,Gustavo A. Madero,52.0,85.97863187127028,92.25986155800425
+Poisson GLM,,val,alcaldia,Iztacalco,52.0,55.07503561967516,41.394679887491925
+Poisson GLM,,val,alcaldia,Iztapalapa,52.0,46.428247528402046,50.948307796475234
+Poisson GLM,,val,alcaldia,La Magdalena Contreras,52.0,6.275462787607413,2.8269350325496156
+Poisson GLM,,val,alcaldia,Miguel Hidalgo,52.0,3.612123820262293,3.5772739819567154
+Poisson GLM,,val,alcaldia,Milpa Alta,52.0,45.51923413708801,15.176325945642116
+Poisson GLM,,val,alcaldia,Tlalpan,52.0,39.116097409144814,36.878745697004675
+Poisson GLM,,val,alcaldia,Tláhuac,52.0,32.4534910797312,16.312933008883018
+Poisson GLM,,val,alcaldia,Venustiano Carranza,52.0,12.683179982367186,12.20130110691785
+Poisson GLM,,val,alcaldia,Xochimilco,52.0,10.93150318786452,7.810098009370628
+Poisson GLM,,val,alcaldia,Álvaro Obregón,52.0,8.48433288949335,7.219920402232946
+Poisson GLM,,val,tercil,T1 Alta vulnerabilidad,312.0,30.120672688306332,21.65889091498755
+Poisson GLM,,val,tercil,T2 Media vulnerabilidad,260.0,33.5337027684158,31.174150759395474
+Poisson GLM,,val,tercil,T3 Baja vulnerabilidad,260.0,20.345716019272015,18.93322238592732
+Binomial Negativa (NB2),,val,global,Global,832.0,26.948194587522273,25.288369751343104
+Binomial Negativa (NB2),,val,alcaldia,Azcapotzalco,52.0,36.92776201219597,25.1280856673066
+Binomial Negativa (NB2),,val,alcaldia,Benito Juárez,52.0,27.482381499821482,25.767677838254258
+Binomial Negativa (NB2),,val,alcaldia,Coyoacán,52.0,17.254050655479446,17.30303063222732
+Binomial Negativa (NB2),,val,alcaldia,Cuajimalpa de Morelos,52.0,4.533934818171414,2.6807701499349887
+Binomial Negativa (NB2),,val,alcaldia,Cuauhtémoc,52.0,19.09553570625038,22.291216686433735
+Binomial Negativa (NB2),,val,alcaldia,Gustavo A. Madero,52.0,88.70441790067801,109.57582268495091
+Binomial Negativa (NB2),,val,alcaldia,Iztacalco,52.0,44.2786328777111,37.96325287588817
+Binomial Negativa (NB2),,val,alcaldia,Iztapalapa,52.0,71.92458835037472,71.10453135570899
+Binomial Negativa (NB2),,val,alcaldia,La Magdalena Contreras,52.0,5.089690415102302,2.6673698337158154
+Binomial Negativa (NB2),,val,alcaldia,Miguel Hidalgo,52.0,3.679700831702941,3.5878662681315636
+Binomial Negativa (NB2),,val,alcaldia,Milpa Alta,52.0,29.29198723732357,13.18741344716673
+Binomial Negativa (NB2),,val,alcaldia,Tlalpan,52.0,28.087498049089046,30.705864662250796
+Binomial Negativa (NB2),,val,alcaldia,Tláhuac,52.0,25.402677548676134,15.241254579776086
+Binomial Negativa (NB2),,val,alcaldia,Venustiano Carranza,52.0,12.840745318624007,12.203458927085205
+Binomial Negativa (NB2),,val,alcaldia,Xochimilco,52.0,7.798153002480623,7.058003838765075
+Binomial Negativa (NB2),,val,alcaldia,Álvaro Obregón,52.0,8.77935717667522,8.148296573893468
+Binomial Negativa (NB2),,val,tercil,T1 Alta vulnerabilidad,312.0,27.93243243384107,23.32740628623058
+Binomial Negativa (NB2),,val,tercil,T2 Media vulnerabilidad,260.0,31.82741761837195,34.11432024235055
+Binomial Negativa (NB2),,val,tercil,T3 Baja vulnerabilidad,260.0,20.887886141090043,18.815575418470694
+Naive persistencia (y τ−1),,val,global,Global,832.0,21.502172124942124,22.5234375
+Naive persistencia (y τ−1),,val,alcaldia,Azcapotzalco,52.0,33.89441827415048,30.39423076923077
+Naive persistencia (y τ−1),,val,alcaldia,Benito Juárez,52.0,28.33447561539636,27.375
+Naive persistencia (y τ−1),,val,alcaldia,Coyoacán,52.0,14.404562689757416,16.326923076923077
+Naive persistencia (y τ−1),,val,alcaldia,Cuajimalpa de Morelos,52.0,4.301879002213621,3.125
+Naive persistencia (y τ−1),,val,alcaldia,Cuauhtémoc,52.0,18.827467451810286,23.201923076923077
+Naive persistencia (y τ−1),,val,alcaldia,Gustavo A. Madero,52.0,83.94024956012579,104.10576923076923
+Naive persistencia (y τ−1),,val,alcaldia,Iztacalco,52.0,33.73485025476381,36.61538461538461
+Naive persistencia (y τ−1),,val,alcaldia,Iztapalapa,52.0,29.562710731294885,30.23076923076923
+Naive persistencia (y τ−1),,val,alcaldia,La Magdalena Contreras,52.0,5.346749997905855,3.5865384615384617
+Naive persistencia (y τ−1),,val,alcaldia,Miguel Hidalgo,52.0,3.5567754394797486,3.173076923076923
+Naive persistencia (y τ−1),,val,alcaldia,Milpa Alta,52.0,10.75714917006228,9.807692307692308
+Naive persistencia (y τ−1),,val,alcaldia,Tlalpan,52.0,22.574098527093287,27.403846153846153
+Naive persistencia (y τ−1),,val,alcaldia,Tláhuac,52.0,21.91668654574859,16.60576923076923
+Naive persistencia (y τ−1),,val,alcaldia,Venustiano Carranza,52.0,14.77447427154432,13.413461538461538
+Naive persistencia (y τ−1),,val,alcaldia,Xochimilco,52.0,8.181186231456907,8.086538461538462
+Naive persistencia (y τ−1),,val,alcaldia,Álvaro Obregón,52.0,9.927020236270286,6.923076923076923
+Naive persistencia (y τ−1),,val,tercil,T1 Alta vulnerabilidad,312.0,16.389763533926967,15.95352564102564
+Naive persistencia (y τ−1),,val,tercil,T2 Media vulnerabilidad,260.0,29.335694664983567,32.83653846153846
+Naive persistencia (y τ−1),,val,tercil,T3 Baja vulnerabilidad,260.0,19.80353989411886,20.09423076923077
+Naive estacional (y τ−52),,val,global,Global,832.0,99.52500847400542,50.52103365384615
+Naive estacional (y τ−52),,val,alcaldia,Azcapotzalco,52.0,148.850904812899,53.11538461538461
+Naive estacional (y τ−52),,val,alcaldia,Benito Juárez,52.0,50.88778434484443,40.63461538461539
+Naive estacional (y τ−52),,val,alcaldia,Coyoacán,52.0,102.96106667430128,71.1923076923077
+Naive estacional (y τ−52),,val,alcaldia,Cuajimalpa de Morelos,52.0,15.72768273948764,7.384615384615385
+Naive estacional (y τ−52),,val,alcaldia,Cuauhtémoc,52.0,54.420204595001195,42.73076923076923
+Naive estacional (y τ−52),,val,alcaldia,Gustavo A. Madero,52.0,592.5088125995086,237.40384615384616
+Naive estacional (y τ−52),,val,alcaldia,Iztacalco,52.0,217.61758550857726,120.07692307692308
+Naive estacional (y τ−52),,val,alcaldia,Iztapalapa,52.0,84.30732953535049,58.61538461538461
+Naive estacional (y τ−52),,val,alcaldia,La Magdalena Contreras,52.0,11.421528199510654,5.201923076923077
+Naive estacional (y τ−52),,val,alcaldia,Miguel Hidalgo,52.0,10.256444881935588,4.278846153846154
+Naive estacional (y τ−52),,val,alcaldia,Milpa Alta,52.0,85.81277102981895,16.89423076923077
+Naive estacional (y τ−52),,val,alcaldia,Tlalpan,52.0,75.25585080352604,57.69230769230769
+Naive estacional (y τ−52),,val,alcaldia,Tláhuac,52.0,76.53888700036194,44.36538461538461
+Naive estacional (y τ−52),,val,alcaldia,Venustiano Carranza,52.0,32.00754657066806,25.634615384615383
+Naive estacional (y τ−52),,val,alcaldia,Xochimilco,52.0,17.919050020725685,11.326923076923077
+Naive estacional (y τ−52),,val,alcaldia,Álvaro Obregón,52.0,15.906686267569766,11.788461538461538
+Naive estacional (y τ−52),,val,tercil,T1 Alta vulnerabilidad,312.0,58.54256943154896,32.34935897435897
+Naive estacional (y τ−52),,val,tercil,T2 Media vulnerabilidad,260.0,174.75366273716224,80.45769230769231
+Naive estacional (y τ−52),,val,tercil,T3 Baja vulnerabilidad,260.0,73.4752810617963,42.39038461538462
+Poisson GLM,,test,global,Global,1664.0,28.283618388720846,25.608757988630824
+Poisson GLM,,test,alcaldia,Azcapotzalco,104.0,44.560813405427034,34.9550069023682
+Poisson GLM,,test,alcaldia,Benito Juárez,104.0,23.18985112022627,32.26574976905649
+Poisson GLM,,test,alcaldia,Coyoacán,104.0,20.44055624926728,22.094878649379158
+Poisson GLM,,test,alcaldia,Cuajimalpa de Morelos,104.0,8.425114379026246,4.831870427037648
+Poisson GLM,,test,alcaldia,Cuauhtémoc,104.0,31.540227518033205,34.6363789918285
+Poisson GLM,,test,alcaldia,Gustavo A. Madero,104.0,29.68185805365513,47.333230902941594
+Poisson GLM,,test,alcaldia,Iztacalco,104.0,24.021417721984026,20.63440801505821
+Poisson GLM,,test,alcaldia,Iztapalapa,104.0,31.068185302645528,46.89314930221838
+Poisson GLM,,test,alcaldia,La Magdalena Contreras,104.0,14.816030807493055,6.53143079881618
+Poisson GLM,,test,alcaldia,Miguel Hidalgo,104.0,10.223817340898382,7.599288570571888
+Poisson GLM,,test,alcaldia,Milpa Alta,104.0,63.652265781574215,21.565724003136513
+Poisson GLM,,test,alcaldia,Tlalpan,104.0,44.450075805030295,56.22833657708631
+Poisson GLM,,test,alcaldia,Tláhuac,104.0,25.409338041297858,16.707672653777145
+Poisson GLM,,test,alcaldia,Venustiano Carranza,104.0,30.844601388422696,20.582677701644773
+Poisson GLM,,test,alcaldia,Xochimilco,104.0,40.362359597328386,27.268912305045085
+Poisson GLM,,test,alcaldia,Álvaro Obregón,104.0,9.851381707223954,9.611412248127095
+Poisson GLM,,test,tercil,T1 Alta vulnerabilidad,624.0,36.62637588922822,29.199204273346602
+Poisson GLM,,test,tercil,T2 Media vulnerabilidad,520.0,20.56487465006241,20.598719858961864
+Poisson GLM,,test,tercil,T3 Baja vulnerabilidad,520.0,25.991053126770435,26.31026057664085
+Binomial Negativa (NB2),,test,global,Global,1664.0,24.400015005750397,25.62456348619403
+Binomial Negativa (NB2),,test,alcaldia,Azcapotzalco,104.0,40.778206555229985,34.25627891720165
+Binomial Negativa (NB2),,test,alcaldia,Benito Juárez,104.0,24.614612301530183,31.53971420707681
+Binomial Negativa (NB2),,test,alcaldia,Coyoacán,104.0,19.07472505309679,22.058677577330197
+Binomial Negativa (NB2),,test,alcaldia,Cuajimalpa de Morelos,104.0,6.188234449326631,4.2961809258755785
+Binomial Negativa (NB2),,test,alcaldia,Cuauhtémoc,104.0,27.64197926778112,33.562911361030906
+Binomial Negativa (NB2),,test,alcaldia,Gustavo A. Madero,104.0,32.11721882489263,52.268393910119556
+Binomial Negativa (NB2),,test,alcaldia,Iztacalco,104.0,20.956056805513047,20.34446622342838
+Binomial Negativa (NB2),,test,alcaldia,Iztapalapa,104.0,56.69044236395061,72.72957689528346
+Binomial Negativa (NB2),,test,alcaldia,La Magdalena Contreras,104.0,11.869372132424456,5.968281144407782
+Binomial Negativa (NB2),,test,alcaldia,Miguel Hidalgo,104.0,10.389514085618687,7.60070301862174
+Binomial Negativa (NB2),,test,alcaldia,Milpa Alta,104.0,40.16503809619026,18.89616243007529
+Binomial Negativa (NB2),,test,alcaldia,Tlalpan,104.0,22.787730804110197,39.9321613699478
+Binomial Negativa (NB2),,test,alcaldia,Tláhuac,104.0,16.936625190290165,14.001002517247313
+Binomial Negativa (NB2),,test,alcaldia,Venustiano Carranza,104.0,27.184039826850167,20.180793082422074
+Binomial Negativa (NB2),,test,alcaldia,Xochimilco,104.0,23.568111338934816,21.638816481841708
+Binomial Negativa (NB2),,test,alcaldia,Álvaro Obregón,104.0,9.438332996266636,10.718895717194329
+Binomial Negativa (NB2),,test,tercil,T1 Alta vulnerabilidad,624.0,28.669553320983415,28.861000139800556
+Binomial Negativa (NB2),,test,tercil,T2 Media vulnerabilidad,520.0,19.176776580569822,21.561745971807984
+Binomial Negativa (NB2),,test,tercil,T3 Baja vulnerabilidad,520.0,24.499807452651353,25.80365701625226
+Naive persistencia (y τ−1),,test,global,Global,1664.0,19.1390505551923,22.873197115384617
+Naive persistencia (y τ−1),,test,alcaldia,Azcapotzalco,104.0,35.765653231069855,39.29807692307692
+Naive persistencia (y τ−1),,test,alcaldia,Benito Juárez,104.0,23.5448745335363,33.68269230769231
+Naive persistencia (y τ−1),,test,alcaldia,Coyoacán,104.0,23.598965583302444,25.692307692307693
+Naive persistencia (y τ−1),,test,alcaldia,Cuajimalpa de Morelos,104.0,4.84431033098557,4.427884615384615
+Naive persistencia (y τ−1),,test,alcaldia,Cuauhtémoc,104.0,25.536678864677476,34.70192307692308
+Naive persistencia (y τ−1),,test,alcaldia,Gustavo A. Madero,104.0,37.577651592374394,51.59615384615385
+Naive persistencia (y τ−1),,test,alcaldia,Iztacalco,104.0,23.92278137210811,22.721153846153847
+Naive persistencia (y τ−1),,test,alcaldia,Iztapalapa,104.0,23.639442684165946,36.13461538461539
+Naive persistencia (y τ−1),,test,alcaldia,La Magdalena Contreras,104.0,11.683271432418532,6.855769230769231
+Naive persistencia (y τ−1),,test,alcaldia,Miguel Hidalgo,104.0,11.448672177418457,9.274038461538462
+Naive persistencia (y τ−1),,test,alcaldia,Milpa Alta,104.0,9.05054593573869,11.024038461538462
+Naive persistencia (y τ−1),,test,alcaldia,Tlalpan,104.0,8.93767648302778,25.201923076923077
+Naive persistencia (y τ−1),,test,alcaldia,Tláhuac,104.0,12.982617747828689,14.673076923076923
+Naive persistencia (y τ−1),,test,alcaldia,Venustiano Carranza,104.0,32.24214896581775,24.442307692307693
+Naive persistencia (y τ−1),,test,alcaldia,Xochimilco,104.0,9.640461848104506,14.85576923076923
+Naive persistencia (y τ−1),,test,alcaldia,Álvaro Obregón,104.0,11.809056100502241,11.389423076923077
+Naive persistencia (y τ−1),,test,tercil,T1 Alta vulnerabilidad,624.0,12.655669355214023,18.12419871794872
+Naive persistencia (y τ−1),,test,tercil,T2 Media vulnerabilidad,520.0,22.07918967235761,22.915384615384614
+Naive persistencia (y τ−1),,test,tercil,T3 Baja vulnerabilidad,520.0,23.97896887800091,28.529807692307692
+Naive estacional (y τ−52),,test,global,Global,1664.0,99.410800991839,46.7109375
+Naive estacional (y τ−52),,test,alcaldia,Azcapotzalco,104.0,166.87718454784013,70.34134615384616
+Naive estacional (y τ−52),,test,alcaldia,Benito Juárez,104.0,183.00597700414448,65.47596153846153
+Naive estacional (y τ−52),,test,alcaldia,Coyoacán,104.0,79.85493960900476,41.18269230769231
+Naive estacional (y τ−52),,test,alcaldia,Cuajimalpa de Morelos,104.0,17.005525336319597,7.605769230769231
+Naive estacional (y τ−52),,test,alcaldia,Cuauhtémoc,104.0,167.98508502583047,76.11057692307692
+Naive estacional (y τ−52),,test,alcaldia,Gustavo A. Madero,104.0,235.1981524245255,134.58173076923077
+Naive estacional (y τ−52),,test,alcaldia,Iztacalco,104.0,78.67008325384754,42.11538461538461
+Naive estacional (y τ−52),,test,alcaldia,Iztapalapa,104.0,148.99524500698905,63.78846153846154
+Naive estacional (y τ−52),,test,alcaldia,La Magdalena Contreras,104.0,23.604732556008113,10.033653846153847
+Naive estacional (y τ−52),,test,alcaldia,Miguel Hidalgo,104.0,32.39168353324981,12.951923076923077
+Naive estacional (y τ−52),,test,alcaldia,Milpa Alta,104.0,64.80005458699236,25.514423076923077
+Naive estacional (y τ−52),,test,alcaldia,Tlalpan,104.0,116.83055330562972,81.0
+Naive estacional (y τ−52),,test,alcaldia,Tláhuac,104.0,67.08153568973522,29.610576923076923
+Naive estacional (y τ−52),,test,alcaldia,Venustiano Carranza,104.0,73.6914921669226,33.48557692307692
+Naive estacional (y τ−52),,test,alcaldia,Xochimilco,104.0,95.72139278279988,35.45673076923077
+Naive estacional (y τ−52),,test,alcaldia,Álvaro Obregón,104.0,38.85917903958475,18.120192307692307
+Naive estacional (y τ−52),,test,tercil,T1 Alta vulnerabilidad,624.0,86.17225232135905,40.90064102564103
+Naive estacional (y τ−52),,test,tercil,T2 Media vulnerabilidad,520.0,88.68488644424,47.18173076923077
+Naive estacional (y τ−52),,test,tercil,T3 Baja vulnerabilidad,520.0,126.02297394401393,53.2125
+GRU,42,train,global,Global,3328.0,13.637161865947986,16.29735706297036
+GRU,42,train,alcaldia,Azcapotzalco,208.0,23.387174586300475,21.001240522815632
+GRU,42,train,alcaldia,Benito Juárez,208.0,19.075472791427927,27.783819514971512
+GRU,42,train,alcaldia,Coyoacán,208.0,34.358964949791854,42.22720688581467
+GRU,42,train,alcaldia,Cuajimalpa de Morelos,208.0,4.167491317352507,2.5472428099467206
+GRU,42,train,alcaldia,Cuauhtémoc,208.0,10.985032825198724,19.16683123432673
+GRU,42,train,alcaldia,Gustavo A. Madero,208.0,29.877216931814726,39.68651736470369
+GRU,42,train,alcaldia,Iztacalco,208.0,18.742330445977128,24.734280813198822
+GRU,42,train,alcaldia,Iztapalapa,208.0,13.067961194214385,16.613886810266056
+GRU,42,train,alcaldia,La Magdalena Contreras,208.0,3.3188165595844117,2.1674980483949184
+GRU,42,train,alcaldia,Miguel Hidalgo,208.0,2.564950549040837,2.6909327747730107
+GRU,42,train,alcaldia,Milpa Alta,208.0,1.80599243273053,0.9951030732347415
+GRU,42,train,alcaldia,Tlalpan,208.0,13.618004572109982,24.494154187349174
+GRU,42,train,alcaldia,Tláhuac,208.0,24.18967289758097,16.011583367219338
+GRU,42,train,alcaldia,Venustiano Carranza,208.0,8.984866334561465,9.828389371816929
+GRU,42,train,alcaldia,Xochimilco,208.0,3.397420684818916,4.084086567163467
+GRU,42,train,alcaldia,Álvaro Obregón,208.0,6.653220782662926,6.724939661530348
+GRU,42,train,tercil,T1 Alta vulnerabilidad,1248.0,9.899644723506531,10.727718675604615
+GRU,42,train,tercil,T2 Media vulnerabilidad,1040.0,13.685025162473751,16.704274004239302
+GRU,42,train,tercil,T3 Baja vulnerabilidad,1040.0,18.074319140351964,22.57400618654031
+GRU,42,val,global,Global,832.0,28.141046654932804,23.241910005418156
+GRU,42,val,alcaldia,Azcapotzalco,52.0,43.455442819576895,29.148120403289795
+GRU,42,val,alcaldia,Benito Juárez,52.0,34.458519554298256,26.060841120206394
+GRU,42,val,alcaldia,Coyoacán,52.0,22.43202300567612,20.821920523276695
+GRU,42,val,alcaldia,Cuajimalpa de Morelos,52.0,4.608730276913194,2.852113519723599
+GRU,42,val,alcaldia,Cuauhtémoc,52.0,29.242721361373473,26.560730457305908
+GRU,42,val,alcaldia,Gustavo A. Madero,52.0,96.37079138095011,98.00364508995644
+GRU,42,val,alcaldia,Iztacalco,52.0,40.941066309728484,35.24635063684904
+GRU,42,val,alcaldia,Iztapalapa,52.0,43.62071398538883,37.9933356321775
+GRU,42,val,alcaldia,La Magdalena Contreras,52.0,5.790742696080395,2.8877095923973966
+GRU,42,val,alcaldia,Miguel Hidalgo,52.0,3.77023293388126,2.718794201429074
+GRU,42,val,alcaldia,Milpa Alta,52.0,34.337375195561016,13.807882973780998
+GRU,42,val,alcaldia,Tlalpan,52.0,27.039010339267318,30.71617242006155
+GRU,42,val,alcaldia,Tláhuac,52.0,28.148764385046913,17.26443292085941
+GRU,42,val,alcaldia,Venustiano Carranza,52.0,18.91389141248759,13.661092480787865
+GRU,42,val,alcaldia,Xochimilco,52.0,8.469707612939995,7.1881636793796835
+GRU,42,val,alcaldia,Álvaro Obregón,52.0,8.65701320975495,6.939254435209127
+GRU,42,val,tercil,T1 Alta vulnerabilidad,312.0,24.567719035714077,18.309616203109425
+GRU,42,val,tercil,T2 Media vulnerabilidad,260.0,33.898298517966865,31.34049123250521
+GRU,42,val,tercil,T3 Baja vulnerabilidad,260.0,26.671787934961202,21.062081341101575
+GRU,42,test,global,Global,1664.0,22.363403858944334,23.589215061806428
+GRU,42,test,alcaldia,Azcapotzalco,104.0,39.4555493210415,33.46510220490969
+GRU,42,test,alcaldia,Benito Juárez,104.0,27.192588212087507,34.26677285707914
+GRU,42,test,alcaldia,Coyoacán,104.0,20.15803127623914,24.659708738327026
+GRU,42,test,alcaldia,Cuajimalpa de Morelos,104.0,6.399598298558275,4.45772158411833
+GRU,42,test,alcaldia,Cuauhtémoc,104.0,32.427341169610195,34.34463539490333
+GRU,42,test,alcaldia,Gustavo A. Madero,104.0,34.840688725310336,60.250101859752945
+GRU,42,test,alcaldia,Iztacalco,104.0,18.935790372044735,22.108472503148594
+GRU,42,test,alcaldia,Iztapalapa,104.0,22.159305196185134,36.003055590849655
+GRU,42,test,alcaldia,La Magdalena Contreras,104.0,13.139315310937095,6.3513028266338205
+GRU,42,test,alcaldia,Miguel Hidalgo,104.0,12.78544991923519,7.674091116740153
+GRU,42,test,alcaldia,Milpa Alta,104.0,46.57728068115981,19.63427975372626
+GRU,42,test,alcaldia,Tlalpan,104.0,17.90437231322103,36.34208365587088
+GRU,42,test,alcaldia,Tláhuac,104.0,15.517722874542256,13.578016164211126
+GRU,42,test,alcaldia,Venustiano Carranza,104.0,29.766596667320922,20.042080535338474
+GRU,42,test,alcaldia,Xochimilco,104.0,10.521167530449048,14.611397128838759
+GRU,42,test,alcaldia,Álvaro Obregón,104.0,10.03366387516719,9.638619074454674
+GRU,42,test,tercil,T1 Alta vulnerabilidad,624.0,20.969860651082396,21.086689186688417
+GRU,42,test,tercil,T2 Media vulnerabilidad,520.0,19.995267587680292,23.299399111362604
+GRU,42,test,tercil,T3 Baja vulnerabilidad,520.0,26.40379197964271,26.882062062391867
+GRU,43,train,global,Global,3328.0,12.516279472743625,15.251423067726696
+GRU,43,train,alcaldia,Azcapotzalco,208.0,22.090382977424305,19.561718451289032
+GRU,43,train,alcaldia,Benito Juárez,208.0,16.641811374786656,25.01293048262596
+GRU,43,train,alcaldia,Coyoacán,208.0,32.22573846781359,40.32544661026735
+GRU,43,train,alcaldia,Cuajimalpa de Morelos,208.0,4.051354510278391,2.5757173225283623
+GRU,43,train,alcaldia,Cuauhtémoc,208.0,9.362651164519203,17.163937447162773
+GRU,43,train,alcaldia,Gustavo A. Madero,208.0,26.79899366393044,36.987028234280075
+GRU,43,train,alcaldia,Iztacalco,208.0,17.69992540739892,24.21801212659249
+GRU,43,train,alcaldia,Iztapalapa,208.0,12.124437076628519,15.272566653214968
+GRU,43,train,alcaldia,La Magdalena Contreras,208.0,3.1084904756455454,2.193942277190777
+GRU,43,train,alcaldia,Miguel Hidalgo,208.0,2.509438962546897,2.5541737681398025
+GRU,43,train,alcaldia,Milpa Alta,208.0,1.6845699222075845,1.0048222268143525
+GRU,43,train,alcaldia,Tlalpan,208.0,11.469146332978186,21.25717199765719
+GRU,43,train,alcaldia,Tláhuac,208.0,21.77017072596521,15.450370139800585
+GRU,43,train,alcaldia,Venustiano Carranza,208.0,8.838768280041625,9.55140239917315
+GRU,43,train,alcaldia,Xochimilco,208.0,3.2515427442772418,4.001893586837328
+GRU,43,train,alcaldia,Álvaro Obregón,208.0,6.633049477455691,6.891635360052953
+GRU,43,train,tercil,T1 Alta vulnerabilidad,1248.0,8.901392879617047,9.8634611469192
+GRU,43,train,tercil,T2 Media vulnerabilidad,1040.0,12.804418267821012,16.044759088525407
+GRU,43,train,tercil,T3 Baja vulnerabilidad,1040.0,16.56600458941813,20.923641351896983
+GRU,43,val,global,Global,832.0,26.57200311074807,22.772923696356322
+GRU,43,val,alcaldia,Azcapotzalco,52.0,40.216448023238826,28.373840377880978
+GRU,43,val,alcaldia,Benito Juárez,52.0,29.59930081034294,24.364873143342827
+GRU,43,val,alcaldia,Coyoacán,52.0,22.330265494029994,21.673812792851376
+GRU,43,val,alcaldia,Cuajimalpa de Morelos,52.0,4.013006648217549,2.7185175946125617
+GRU,43,val,alcaldia,Cuauhtémoc,52.0,26.269060071360535,25.20866698026657
+GRU,43,val,alcaldia,Gustavo A. Madero,52.0,86.9983864248312,90.39534202905801
+GRU,43,val,alcaldia,Iztacalco,52.0,36.04794738928411,35.092283689058746
+GRU,43,val,alcaldia,Iztapalapa,52.0,40.96218662699373,37.03966581821442
+GRU,43,val,alcaldia,La Magdalena Contreras,52.0,5.164598700671788,2.6944398375657888
+GRU,43,val,alcaldia,Miguel Hidalgo,52.0,3.8706256386244724,2.7866429021725287
+GRU,43,val,alcaldia,Milpa Alta,52.0,36.16780696875145,14.037249122674648
+GRU,43,val,alcaldia,Tlalpan,52.0,31.326181005934025,34.64871388215285
+GRU,43,val,alcaldia,Tláhuac,52.0,27.737913208721878,17.621094511105465
+GRU,43,val,alcaldia,Venustiano Carranza,52.0,18.356680705159082,13.688083080145029
+GRU,43,val,alcaldia,Xochimilco,52.0,7.858933096155639,7.1316262025099535
+GRU,43,val,alcaldia,Álvaro Obregón,52.0,8.23270895965194,6.891927178089436
+GRU,43,val,tercil,T1 Alta vulnerabilidad,312.0,24.86960326787142,18.86213156237052
+GRU,43,val,tercil,T2 Media vulnerabilidad,260.0,30.729746025428778,29.757230714192758
+GRU,43,val,tercil,T3 Baja vulnerabilidad,260.0,24.457140007519353,20.481567239302855
+GRU,43,test,global,Global,1664.0,22.712079172701426,23.241692212840114
+GRU,43,test,alcaldia,Azcapotzalco,104.0,42.011484913409376,34.24250124968015
+GRU,43,test,alcaldia,Benito Juárez,104.0,28.766181703293906,33.82667460808387
+GRU,43,test,alcaldia,Coyoacán,104.0,19.961359123175992,23.700775384902954
+GRU,43,test,alcaldia,Cuajimalpa de Morelos,104.0,4.595856632998194,3.933682303016002
+GRU,43,test,alcaldia,Cuauhtémoc,104.0,40.20884711489978,37.20351298955771
+GRU,43,test,alcaldia,Gustavo A. Madero,104.0,29.397426633872534,50.19717366878803
+GRU,43,test,alcaldia,Iztacalco,104.0,19.150201691032706,22.02005082827348
+GRU,43,test,alcaldia,Iztapalapa,104.0,20.413004274768795,30.91038964344905
+GRU,43,test,alcaldia,La Magdalena Contreras,104.0,11.223087277043826,6.113450654424154
+GRU,43,test,alcaldia,Miguel Hidalgo,104.0,11.382499890754746,7.322964887206371
+GRU,43,test,alcaldia,Milpa Alta,104.0,42.90678995457242,19.106572793080257
+GRU,43,test,alcaldia,Tlalpan,104.0,29.13060452057747,44.40462288489709
+GRU,43,test,alcaldia,Tláhuac,104.0,12.262157560429035,12.637015418364452
+GRU,43,test,alcaldia,Venustiano Carranza,104.0,28.47574935988895,19.93189073067445
+GRU,43,test,alcaldia,Xochimilco,104.0,13.58291948575219,16.191846425716694
+GRU,43,test,alcaldia,Álvaro Obregón,104.0,9.925096626752852,10.12395093532709
+GRU,43,test,tercil,T1 Alta vulnerabilidad,624.0,21.58642717885729,21.56064963665528
+GRU,43,test,tercil,T2 Media vulnerabilidad,520.0,18.30886618890905,21.24134969321581
+GRU,43,test,tercil,T3 Baja vulnerabilidad,520.0,28.46607454910676,27.259285823886213
+GRU,44,train,global,Global,3328.0,14.666603976015885,16.44797120664197
+GRU,44,train,alcaldia,Azcapotzalco,208.0,24.324928101780337,20.570900899859573
+GRU,44,train,alcaldia,Benito Juárez,208.0,19.973805803943723,27.59384985611989
+GRU,44,train,alcaldia,Coyoacán,208.0,34.46474543434799,41.09445995092392
+GRU,44,train,alcaldia,Cuajimalpa de Morelos,208.0,4.396760626830723,2.461500677351768
+GRU,44,train,alcaldia,Cuauhtémoc,208.0,11.482812027891018,19.23961627941865
+GRU,44,train,alcaldia,Gustavo A. Madero,208.0,34.113451192167865,44.30905334766094
+GRU,44,train,alcaldia,Iztacalco,208.0,19.272586121018012,22.22496206829181
+GRU,44,train,alcaldia,Iztapalapa,208.0,15.991045020833967,20.1172368984956
+GRU,44,train,alcaldia,La Magdalena Contreras,208.0,3.2697814697057597,2.12962037554154
+GRU,44,train,alcaldia,Miguel Hidalgo,208.0,2.662029423522744,2.770229009481577
+GRU,44,train,alcaldia,Milpa Alta,208.0,1.7055510365620112,0.9932468261283177
+GRU,44,train,alcaldia,Tlalpan,208.0,13.020912673780252,22.65878602174612
+GRU,44,train,alcaldia,Tláhuac,208.0,30.014889733796675,15.564322643555128
+GRU,44,train,alcaldia,Venustiano Carranza,208.0,9.55430365181448,10.460355238272594
+GRU,44,train,alcaldia,Xochimilco,208.0,3.5091660571891095,4.061257065488742
+GRU,44,train,alcaldia,Álvaro Obregón,208.0,6.908895241069503,6.918142147935354
+GRU,44,train,tercil,T1 Alta vulnerabilidad,1248.0,11.25189099864463,10.920744971825908
+GRU,44,train,tercil,T2 Media vulnerabilidad,1040.0,14.849199366580116,17.274802695902494
+GRU,44,train,tercil,T3 Baja vulnerabilidad,1040.0,18.581664158297162,22.253811199160722
+GRU,44,val,global,Global,832.0,28.400221635017942,23.69235777718803
+GRU,44,val,alcaldia,Azcapotzalco,52.0,45.577560038064846,28.895952683228714
+GRU,44,val,alcaldia,Benito Juárez,52.0,31.85968543943909,25.012656221022972
+GRU,44,val,alcaldia,Coyoacán,52.0,20.883962682499085,20.740380965746365
+GRU,44,val,alcaldia,Cuajimalpa de Morelos,52.0,4.987191658456173,2.8591345158907084
+GRU,44,val,alcaldia,Cuauhtémoc,52.0,24.204593272243493,24.17385966044206
+GRU,44,val,alcaldia,Gustavo A. Madero,52.0,112.55766541454575,103.1039878313358
+GRU,44,val,alcaldia,Iztacalco,52.0,38.41865121875345,34.540887250350075
+GRU,44,val,alcaldia,Iztapalapa,52.0,44.63388942048073,44.93801034413851
+GRU,44,val,alcaldia,La Magdalena Contreras,52.0,5.749068327905746,2.9105101892581353
+GRU,44,val,alcaldia,Miguel Hidalgo,52.0,3.800283588559696,2.919721211378391
+GRU,44,val,alcaldia,Milpa Alta,52.0,33.40296686059732,13.740830791684298
+GRU,44,val,alcaldia,Tlalpan,52.0,26.844165611470892,32.03660711875329
+GRU,44,val,alcaldia,Tláhuac,52.0,28.509137873110383,16.131153611036446
+GRU,44,val,alcaldia,Venustiano Carranza,52.0,16.37298419792689,13.232626823278574
+GRU,44,val,alcaldia,Xochimilco,52.0,8.411557014581469,7.125617788388179
+GRU,44,val,alcaldia,Álvaro Obregón,52.0,8.190183541652058,6.7157874290759745
+GRU,44,val,tercil,T1 Alta vulnerabilidad,312.0,24.591797518024425,19.480454973876476
+GRU,44,val,tercil,T2 Media vulnerabilidad,260.0,36.105335206266865,32.090484769986226
+GRU,44,val,tercil,T3 Baja vulnerabilidad,260.0,25.265217004161244,20.3485141483637
+GRU,44,test,global,Global,1664.0,22.042001765649598,23.514812500538447
+GRU,44,test,alcaldia,Azcapotzalco,104.0,40.45883886434789,34.91096009657933
+GRU,44,test,alcaldia,Benito Juárez,104.0,25.074560071593854,33.31047278184157
+GRU,44,test,alcaldia,Coyoacán,104.0,19.347387799372424,24.794936180114746
+GRU,44,test,alcaldia,Cuajimalpa de Morelos,104.0,7.094997624709707,4.616296858741687
+GRU,44,test,alcaldia,Cuauhtémoc,104.0,28.75600133544517,32.87464336248544
+GRU,44,test,alcaldia,Gustavo A. Madero,104.0,32.6191577553109,54.73841472772452
+GRU,44,test,alcaldia,Iztacalco,104.0,19.11462446441235,21.516195132182194
+GRU,44,test,alcaldia,Iztapalapa,104.0,25.301979185769724,41.46549087304335
+GRU,44,test,alcaldia,La Magdalena Contreras,104.0,13.074679975110104,6.281753642054705
+GRU,44,test,alcaldia,Miguel Hidalgo,104.0,12.246101738055305,7.47166598530916
+GRU,44,test,alcaldia,Milpa Alta,104.0,44.813884667462844,19.502074986123123
+GRU,44,test,alcaldia,Tlalpan,104.0,16.572978807982345,35.46762009767386
+GRU,44,test,alcaldia,Tláhuac,104.0,16.113882408638315,13.84327437556707
+GRU,44,test,alcaldia,Venustiano Carranza,104.0,27.876043367073528,20.234154316095207
+GRU,44,test,alcaldia,Xochimilco,104.0,13.886589248045336,15.796714200423313
+GRU,44,test,alcaldia,Álvaro Obregón,104.0,10.32032093706379,9.412332392655886
+GRU,44,test,tercil,T1 Alta vulnerabilidad,624.0,21.627332382168113,22.05948802914757
+GRU,44,test,tercil,T2 Media vulnerabilidad,520.0,19.40502882971406,22.1034786854799
+GRU,44,test,tercil,T3 Baja vulnerabilidad,520.0,25.17657796176293,26.67253568126605
+GRU,45,train,global,Global,3328.0,13.16575474892959,15.290272609142658
+GRU,45,train,alcaldia,Azcapotzalco,208.0,23.237091231147993,20.41062594950199
+GRU,45,train,alcaldia,Benito Juárez,208.0,18.445457461663565,26.462696125874153
+GRU,45,train,alcaldia,Coyoacán,208.0,32.70633494436935,38.59101745715508
+GRU,45,train,alcaldia,Cuajimalpa de Morelos,208.0,4.183943823534767,2.5191332245102296
+GRU,45,train,alcaldia,Cuauhtémoc,208.0,10.43373683366811,17.80825148178981
+GRU,45,train,alcaldia,Gustavo A. Madero,208.0,27.42733059514036,36.91580801514479
+GRU,45,train,alcaldia,Iztacalco,208.0,18.701289013129667,24.20988444181589
+GRU,45,train,alcaldia,Iztapalapa,208.0,11.790933287131928,14.848882244183468
+GRU,45,train,alcaldia,La Magdalena Contreras,208.0,3.317549789058336,2.1922366773852935
+GRU,45,train,alcaldia,Miguel Hidalgo,208.0,2.5820587758257765,2.653201067676911
+GRU,45,train,alcaldia,Milpa Alta,208.0,1.7768588425175709,0.9903459220838088
+GRU,45,train,alcaldia,Tlalpan,208.0,10.934336944024842,20.07271509904128
+GRU,45,train,alcaldia,Tláhuac,208.0,25.928753344985715,16.21420852954571
+GRU,45,train,alcaldia,Venustiano Carranza,208.0,9.197691876727225,10.050019814417912
+GRU,45,train,alcaldia,Xochimilco,208.0,3.335994236829,4.016017956229357
+GRU,45,train,alcaldia,Álvaro Obregón,208.0,6.65271498311924,6.689317739926851
+GRU,45,train,tercil,T1 Alta vulnerabilidad,1248.0,9.514071074091232,9.722401071411486
+GRU,45,train,tercil,T2 Media vulnerabilidad,1040.0,13.232594058330251,16.076832647163133
+GRU,45,train,tercil,T3 Baja vulnerabilidad,1040.0,17.480935849334962,21.185158416399588
+GRU,45,val,global,Global,832.0,27.561985331277768,22.682221198239578
+GRU,45,val,alcaldia,Azcapotzalco,52.0,46.14825011693429,30.085919178449192
+GRU,45,val,alcaldia,Benito Juárez,52.0,32.193989756910995,24.883001799766834
+GRU,45,val,alcaldia,Coyoacán,52.0,19.84102724537967,19.374000191688538
+GRU,45,val,alcaldia,Cuajimalpa de Morelos,52.0,4.293597294714981,2.809488092477505
+GRU,45,val,alcaldia,Cuauhtémoc,52.0,26.39180351723207,24.984978538293106
+GRU,45,val,alcaldia,Gustavo A. Madero,52.0,102.64096451846106,95.40325794770168
+GRU,45,val,alcaldia,Iztacalco,52.0,36.84569965374204,34.17278137573829
+GRU,45,val,alcaldia,Iztapalapa,52.0,41.027680715291766,36.37093027738425
+GRU,45,val,alcaldia,La Magdalena Contreras,52.0,5.416768041704071,2.813959146921451
+GRU,45,val,alcaldia,Miguel Hidalgo,52.0,3.854607380118772,2.7489169171223273
+GRU,45,val,alcaldia,Milpa Alta,52.0,34.62146121354367,13.84672254897081
+GRU,45,val,alcaldia,Tlalpan,52.0,26.676704987198438,31.771407420818623
+GRU,45,val,alcaldia,Tláhuac,52.0,27.066150834874975,16.35542657283636
+GRU,45,val,alcaldia,Venustiano Carranza,52.0,17.28749179833087,13.108555890046633
+GRU,45,val,alcaldia,Xochimilco,52.0,8.400454393607747,7.326112829721891
+GRU,45,val,alcaldia,Álvaro Obregón,52.0,8.285113832398823,6.8600804438957805
+GRU,45,val,tercil,T1 Alta vulnerabilidad,312.0,23.86820336437011,18.08075979944223
+GRU,45,val,tercil,T2 Media vulnerabilidad,260.0,33.870573419529556,30.470832749971976
+GRU,45,val,tercil,T3 Baja vulnerabilidad,260.0,25.68593560331516,20.415363325064
+GRU,45,test,global,Global,1664.0,21.729148875504727,22.223636327347215
+GRU,45,test,alcaldia,Azcapotzalco,104.0,41.07869702547016,34.608808719194855
+GRU,45,test,alcaldia,Benito Juárez,104.0,27.149702782521842,32.8649500149947
+GRU,45,test,alcaldia,Coyoacán,104.0,18.477024721740015,22.635616595928486
+GRU,45,test,alcaldia,Cuajimalpa de Morelos,104.0,5.855063918358728,4.346718359452027
+GRU,45,test,alcaldia,Cuauhtémoc,104.0,31.653961240593528,34.71620877889487
+GRU,45,test,alcaldia,Gustavo A. Madero,104.0,28.231914357676082,46.05667154605572
+GRU,45,test,alcaldia,Iztacalco,104.0,18.925813182309653,21.847206060702984
+GRU,45,test,alcaldia,Iztapalapa,104.0,20.057392617094532,30.621136922102707
+GRU,45,test,alcaldia,La Magdalena Contreras,104.0,12.474181217120123,6.257008244211857
+GRU,45,test,alcaldia,Miguel Hidalgo,104.0,12.502883915160991,7.782833170432311
+GRU,45,test,alcaldia,Milpa Alta,104.0,45.12487832497855,19.527785651385784
+GRU,45,test,alcaldia,Tlalpan,104.0,18.9742615505243,35.13922353891226
+GRU,45,test,alcaldia,Tláhuac,104.0,13.120839140862122,12.719661091382687
+GRU,45,test,alcaldia,Venustiano Carranza,104.0,28.580770038280598,19.72454911011916
+GRU,45,test,alcaldia,Xochimilco,104.0,14.977406309536779,17.051646365569187
+GRU,45,test,alcaldia,Álvaro Obregón,104.0,10.481591665847626,9.678157068215883
+GRU,45,test,tercil,T1 Alta vulnerabilidad,624.0,20.788159860019398,20.219410302260748
+GRU,45,test,tercil,T2 Media vulnerabilidad,520.0,18.415030632494535,20.330660428909155
+GRU,45,test,tercil,T3 Baja vulnerabilidad,520.0,26.17245393709731,26.521683455889043
+GRU,46,train,global,Global,3328.0,13.986839983845483,15.410923908697441
+GRU,46,train,alcaldia,Azcapotzalco,208.0,23.430985857730725,19.814229865486805
+GRU,46,train,alcaldia,Benito Juárez,208.0,18.39133529677421,25.06616434913415
+GRU,46,train,alcaldia,Coyoacán,208.0,33.223457330834414,39.632926523685455
+GRU,46,train,alcaldia,Cuajimalpa de Morelos,208.0,4.210890213840458,2.561795185964841
+GRU,46,train,alcaldia,Cuauhtémoc,208.0,10.198363662434875,17.022907371704395
+GRU,46,train,alcaldia,Gustavo A. Madero,208.0,31.000739270046534,40.11736147449567
+GRU,46,train,alcaldia,Iztacalco,208.0,19.721619695306877,22.743482350156857
+GRU,46,train,alcaldia,Iztapalapa,208.0,14.529518200419846,18.18213243667896
+GRU,46,train,alcaldia,La Magdalena Contreras,208.0,3.278105667047361,2.1272855389576693
+GRU,46,train,alcaldia,Miguel Hidalgo,208.0,2.6232940438956245,2.706480511679099
+GRU,46,train,alcaldia,Milpa Alta,208.0,1.686639254706939,0.9820507870843778
+GRU,46,train,alcaldia,Tlalpan,208.0,11.541736938700373,19.5007962171848
+GRU,46,train,alcaldia,Tláhuac,208.0,29.942364830229362,15.213953270361973
+GRU,46,train,alcaldia,Venustiano Carranza,208.0,9.642994869301095,10.064523527255425
+GRU,46,train,alcaldia,Xochimilco,208.0,3.4460250757163156,4.0483526805272465
+GRU,46,train,alcaldia,Álvaro Obregón,208.0,6.921369534542739,6.790340448801334
+GRU,46,train,tercil,T1 Alta vulnerabilidad,1248.0,10.737398327803366,10.009095155132504
+GRU,46,train,tercil,T2 Media vulnerabilidad,1040.0,14.299522716607541,16.455500597334826
+GRU,46,train,tercil,T3 Baja vulnerabilidad,1040.0,17.57348723833397,20.84854172433798
+GRU,46,val,global,Global,832.0,29.954477932356482,23.924508067062842
+GRU,46,val,alcaldia,Azcapotzalco,52.0,43.14574973409314,28.297703655866478
+GRU,46,val,alcaldia,Benito Juárez,52.0,33.640266549318504,25.283458654697125
+GRU,46,val,alcaldia,Coyoacán,52.0,23.516895969758075,22.05351636042962
+GRU,46,val,alcaldia,Cuajimalpa de Morelos,52.0,4.5608520745199606,2.9472345159604
+GRU,46,val,alcaldia,Cuauhtémoc,52.0,25.930586949310797,24.90941674892719
+GRU,46,val,alcaldia,Gustavo A. Madero,52.0,127.92537144701576,105.17811581721672
+GRU,46,val,alcaldia,Iztacalco,52.0,37.6913341038908,35.23981982011061
+GRU,46,val,alcaldia,Iztapalapa,52.0,43.336380560970646,40.31199895418607
+GRU,46,val,alcaldia,La Magdalena Contreras,52.0,5.861621953588559,2.959417753494703
+GRU,46,val,alcaldia,Miguel Hidalgo,52.0,4.131151487726604,2.8936139895365787
+GRU,46,val,alcaldia,Milpa Alta,52.0,36.35809061838167,14.209577673902878
+GRU,46,val,alcaldia,Tlalpan,52.0,30.225826745772572,34.098544340867264
+GRU,46,val,alcaldia,Tláhuac,52.0,28.98301129883286,16.717366195642033
+GRU,46,val,alcaldia,Venustiano Carranza,52.0,16.738088787158162,13.37789066021259
+GRU,46,val,alcaldia,Xochimilco,52.0,8.445802301889453,7.1279650422242975
+GRU,46,val,alcaldia,Álvaro Obregón,52.0,8.78061633547622,7.186488889730894
+GRU,46,val,tercil,T1 Alta vulnerabilidad,312.0,25.535122246572627,19.23747832671954
+GRU,46,val,tercil,T2 Media vulnerabilidad,260.0,39.13925254961218,32.78590994064624
+GRU,46,val,tercil,T3 Baja vulnerabilidad,260.0,26.072930138041425,20.6875418818914
+GRU,46,test,global,Global,1664.0,22.20286765965579,22.71092829072418
+GRU,46,test,alcaldia,Azcapotzalco,104.0,38.53644687754565,33.58283185041868
+GRU,46,test,alcaldia,Benito Juárez,104.0,26.00787732057447,32.449224362006554
+GRU,46,test,alcaldia,Coyoacán,104.0,19.179902332554555,24.018802780371445
+GRU,46,test,alcaldia,Cuajimalpa de Morelos,104.0,5.656286939652256,4.21234852877947
+GRU,46,test,alcaldia,Cuauhtémoc,104.0,31.533817836575672,34.187733503488396
+GRU,46,test,alcaldia,Gustavo A. Madero,104.0,28.716322196520938,46.7812133202186
+GRU,46,test,alcaldia,Iztacalco,104.0,18.53540418448276,21.185822972884544
+GRU,46,test,alcaldia,Iztapalapa,104.0,19.84108849896709,33.73450488310594
+GRU,46,test,alcaldia,La Magdalena Contreras,104.0,13.215874917211883,6.300786414971719
+GRU,46,test,alcaldia,Miguel Hidalgo,104.0,12.857169486711895,7.617173181130336
+GRU,46,test,alcaldia,Milpa Alta,104.0,48.906069572632944,20.03414216179114
+GRU,46,test,alcaldia,Tlalpan,104.0,20.75657451098071,37.74611539107103
+GRU,46,test,alcaldia,Tláhuac,104.0,16.189777259859596,13.952591781432812
+GRU,46,test,alcaldia,Venustiano Carranza,104.0,28.422450619220292,20.336696757720066
+GRU,46,test,alcaldia,Xochimilco,104.0,16.070408584370206,17.652175362293537
+GRU,46,test,alcaldia,Álvaro Obregón,104.0,10.820411416631714,9.582689399902637
+GRU,46,test,tercil,T1 Alta vulnerabilidad,624.0,22.49663222400374,21.570052665777695
+GRU,46,test,tercil,T2 Media vulnerabilidad,520.0,18.430175071301594,20.419754195901064
+GRU,46,test,tercil,T3 Baja vulnerabilidad,520.0,25.62304277079245,26.37115313548308
